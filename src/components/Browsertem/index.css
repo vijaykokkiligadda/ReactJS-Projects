@@ -1,0 +1,46 @@
+.list-item {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.all-details {
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 30px;
+}
+.time {
+  margin-right: 20px;
+  margin-top: 0px;
+}
+.image {
+  height: 30px;
+  margin-right: 20px;
+}
+.title {
+  margin-top: 0px;
+  margin-right: 20px;
+  color: #000000;
+}
+.domain-url {
+  margin-top: 0px;
+  margin-right: 20px;
+  color: #475569;
+}
+.del-icon {
+  margin-top: 0px;
+  width: 40px;
+  margin-bottom: 30px;
+}
+.head {
+  font-size: 24px;
+  color: #000000;
+}
+.empty {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.bro{
+  border: none;
+  outline: none;
+}
